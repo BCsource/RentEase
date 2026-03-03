@@ -1,0 +1,137 @@
+.pageCenter {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.profileCard {
+    width: 100%;
+    max-width: 800px;
+    padding: 50px 30px;
+    border-radius: 30px;
+    margin: 40px auto;
+    background: #f2f0f059;
+    backdrop-filter: blur(10px);
+    border: 1px solid #D9AE89;
+}
+
+.profileCard:hover {
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45);
+    transform: translateY(-3px);
+    transition: all 0.3s ease;
+}
+
+#updateInfo {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 12px 10px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    font-size: 50px;
+    color: #734230;
+    margin: 0 auto 60px auto;
+    backdrop-filter: blur(10px);
+
+    width: fit-content;
+    padding: 10px 40px;
+    border-radius: 12px
+}
+
+#updateInfo input {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+#updateInfo input:focus {
+    outline: none;
+    border-color: #F2F0F0;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+}
+
+label {
+    font-size: 18px;
+    color: #40251F;
+    font-weight: bold;
+}
+
+#updateInfo button {
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-top: 15px;
+    padding: 6px 20px;
+}
+
+.errorMsg {
+    grid-column: 1 / -1;
+    color: #40251F;
+    font-size: 14px;
+    margin: 0;
+    text-align: center;
+}
+
+#resetUser {
+    text-align: center;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+#resetUser label {
+    color: #40251F;
+    font-size: 16px;
+    font-weight: lighter;
+}
+
+button {
+    padding: 6px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+
+    background-color: #40251F;
+    color: #F2F0F0;
+    font-weight: bold;
+
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        background-color 0.15s ease;
+}
+
+button:hover {
+    background-color: #291814;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,147 @@
+.pageCenter {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.homeCards {
+    width: 100%;
+    max-width: 1500px;
+    padding: 50px 30px;
+    border-radius: 30px;
+    margin: 40px auto;
+    background: #f2f0f059;
+    backdrop-filter: blur(10px);
+    border: 1px solid #D9AE89;
+}
+
+#mainHome {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.flat-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px;
+    border: 2px solid #a66844;
+    background-color: #734230;
+    border-radius: 50px;
+    box-shadow: 0 15px 40px rgba(49, 49, 49, 0.35);
+    animation: fadeInUp 0.7s ease;
+}
+
+.flat-card:hover {
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45);
+    transform: translateY(-3px);
+    transition: all 0.3s ease;
+}
+
+
+h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    font-size: 50px;
+    color: #734230;
+    margin: 0 auto 60px auto;
+    backdrop-filter: blur(10px);
+
+    width: fit-content;
+    padding: 10px 40px;
+    border-radius: 12px;
+}
+
+.flat-info h3 {
+    margin-bottom: 15px;
+}
+
+
+.label {
+    font-size: 18px;
+    margin-right: 5px;
+    color: #D9AE89;
+    font-weight: bold;
+}
+
+
+
+.value {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+    color: #F2F0F0;
+}
+
+.valueCity {
+    font-size: 25px;
+    font-weight: bold;
+    color: #F2F0F0;
+}
+
+
+button {
+    padding: 6px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    width: 100px;
+    height: auto;
+
+
+    background-color: #40251F;
+    color: #F2F0F0;
+    font-weight: bold;
+
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        background-color 0.15s ease;
+}
+
+.flat-card button {
+    align-self: flex-end;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #291814;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 1000px) {
+    #mainHome {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    #mainHome {
+        grid-template-columns: 1fr;
+    }
+}

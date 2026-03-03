@@ -1,0 +1,354 @@
+body {
+    font-family: monospace;
+    background-image: url(../assets/City-with-apartment-and-shooping-mall-Graphics-3366119-1copy2.jpg);
+    background-color: #F2F0F0;
+
+    margin: 0;
+    padding-top: 140px;
+}
+
+
+.navBar {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+
+#headBarContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #40251F;
+    padding: 15px 20px;
+    gap: 10px;
+}
+
+#headBarContainer a {
+
+    color: #F2F0F0;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 19px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#headBarContainer a:hover {
+    background-color: #291814;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+#headBarContainer a:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navLinks {
+    display: flex;
+    gap: 15px;
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.logo img {
+    width: 200px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+
+#headbar2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    width: auto;
+    padding: 0;
+}
+
+#greetUser {
+    font-family: monospace;
+    display: flex;
+    align-items: center;
+    padding: 5px 15px;
+    height: 40px;
+    box-shadow: 0 15px 40px rgba(49, 49, 49, 0.35);
+    animation: fadeInUp 0.7s ease;
+    width: auto;
+    font-size: 18px;
+    color: #F2F0F0;
+    white-space: nowrap;
+    border-radius: 40px;
+}
+
+#greetUser:hover {
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45);
+    transform: translateY(-3px);
+    transition: all 0.3s ease;
+}
+
+.logoutBtn {
+    background-color: #d9ae89;
+    color: #291814;
+    border-radius: 30px;
+    padding: 10px;
+    width: 80px;
+    height: auto;
+    cursor: pointer;
+    font-size: 15px;
+    font-family: monospace;
+
+
+}
+
+.logoutBtn:hover {
+    background-color: #291814;
+    color: #d9ae89;
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45);
+    transform: translateY(-3px);
+    transition: all 0.3s ease;
+}
+
+
+footer,
+.footer {
+    background-color: #40251F;
+    width: 100%;
+    padding: 20px 0 10px 0;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #F2F0F0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    gap: 20px;
+}
+
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+}
+
+.footerMotto {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.footerLocation {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+
+.school-logo {
+    width: 80px !important;
+    height: auto;
+    border-radius: 8px;
+    margin: 0 !important;
+}
+
+
+.footer-right {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+    flex: 1;
+}
+
+.footer-right img {
+    width: 25px !important;
+    height: 25px !important;
+    transition: transform 0.3s ease;
+    filter: brightness(0) invert(1);
+}
+
+.footer-right img:hover {
+    transform: scale(1.2);
+}
+
+.footer-bottom {
+    margin-top: 20px;
+    font-size: 11px;
+    opacity: 0.6;
+    border-top: 1px solid rgba(242, 240, 240, 0.1);
+    width: 100%;
+    padding-top: 10px;
+    text-align: center;
+}
+
+
+.custom-alert {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #F2F0F0;
+    color: #291814;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 1px solid #A66844;
+    animation: slideIn 0.5s ease;
+}
+
+.custom-alert.hidden {
+    display: none;
+}
+
+.custom-alert button {
+    background-color: #A66844;
+    border: none;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    align-self: flex-end;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* MOBILE AND TABLET RESPONSIVE*/
+
+@media (max-width: 900px) {
+
+
+    #headBarContainer {
+        padding: 10px;
+    }
+
+    .logo img {
+        width: 150px;
+    }
+
+    .navLinks {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #headBarContainer a {
+        font-size: 16px;
+    }
+
+
+    #headbar2 {
+        flex-direction: column;
+        gap: 10px;
+        align-items: stretch;
+    }
+
+    #greetUser,
+    .logoutBtn {
+        width: 100%;
+        text-align: center;
+    }
+
+
+    .profileCard,
+    .newFlat {
+        width: 90%;
+        padding: 25px;
+        border-radius: 25px;
+    }
+
+
+    h2 {
+        font-size: 36px;
+        margin-bottom: 30px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+
+    form {
+        width: 100%;
+    }
+}
+
+
+
+@media (max-width: 600px) {
+
+
+    .navLinks {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+
+    .logo img {
+        width: 120px;
+    }
+
+
+    #NewFlatForm,
+    #updateInfo {
+        grid-template-columns: 1fr;
+    }
+
+    label {
+        text-align: left;
+    }
+
+
+    input {
+        font-size: 16px;
+    }
+
+
+    button {
+        width: 100%;
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-left {
+        text-align: center;
+        align-items: center;
+    }
+
+    .footer-right {
+        justify-content: center;
+    }
+}

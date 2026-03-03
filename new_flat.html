@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Flat Page</title>
+
+    <link rel="stylesheet" href="./STYLES/main.css">
+    <link rel="stylesheet" href="./STYLES/new_flat.css">
+</head>
+
+<body>
+    <nav class="navBar">
+        <div class="headBarContainer" id="headBarContainer">
+            <div id="logo" class="logo">
+                <img src="ASSETS/maincopy.jpg" alt="company_logo">
+            </div>
+            <div class="navLinks">
+                <a href="./index.html">HOME</a>
+                <a href="./all_flats.html">ALL FLATS</a>
+                <a href="./new_flat.html">ADD FLAT</a>
+                <a href="./profile.html">PROFILE</a>
+            </div>
+
+
+
+
+            <div class="headbar2" id="headbar2">
+                <div id="greetUser"></div>
+                <button id="logoutBtn" class="logoutBtn" onclick="logout()">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <div class="pageCenter">
+        <div class="newFlat" id="newFlat">
+
+            <h2>New Flat</h2>
+            <h3>Add a new flat:</h3>
+
+            <form id="NewFlatForm">
+
+                <label for="city">City:</label>
+                <input type="text" id="city" name="city" placeholder="Enter City name" required>
+
+                <label for="streetName">Street Name:</label>
+                <input type="text" id="streetName" name="streetName" placeholder="Enter Street Name" required>
+
+                <label for="streetNumber">Street Number:</label>
+                <input type="number" id="streetNumber" name="streetNumber" placeholder="Enter Street Number" required>
+
+                <label for="areaSize">Area Size (m²):</label>
+                <input type="number" id="areaSize" name="areaSize" placeholder="Enter Area Size" required>
+
+                <label for="ac">Has Air Conditioning:</label>
+                <input type="checkbox" id="ac" name="ac">
+
+                <label for="yearBuilt">Year Built:</label>
+                <input type="date" id="yearBuilt" name="yearBuilt" placeholder="Enter Year Built" required>
+
+                <label for="rentPrice">Rent Price (€):</label>
+                <input type="number" id="rentPrice" name="rentPrice" placeholder="Enter Rent Price" required>
+
+                <label for="dateAvailable">Date Available:</label>
+                <input type="date" id="dateAvailable" name="dateAvailable" required>
+
+
+                <button type="submit">Save Flat</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="customAlert" class="custom-alert hidden">
+        <span id="alertMessage"></span>
+        <button onclick="closeAlert()">OK</button>
+    </div>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <span class="footerMotto">RentEase, a FlatFinder School project made by Bruna Caetano.</span>
+                <span class="footerLocation">Portugal</span>
+            </div>
+
+            <div class="footer-center">
+                <img src="assets/israelita.jpg" alt="TechOf" class="school-logo">
+            </div>
+
+            <div class="footer-right">
+                <a href="#"><img src="assets/linkedin.png" alt="Linkedin"></a>
+                <a href="#"><img src="assets/instagram-circle.png" alt="Instagram"></a>
+                <a href="#"><img src="assets/facebook.png" alt="Facebook"></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 All rights reserved
+        </div>
+    </footer>
+
+    <script src="SCRIPTS/data.js"></script>
+    <script src="SCRIPTS/new_flat.js"></script>
+</body>
+
+</html>

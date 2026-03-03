@@ -1,0 +1,167 @@
+#headBarContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-direction: row;
+}
+
+
+.logo {
+    margin: 0;
+    display: flex;
+
+}
+
+.navMotto h4 {
+    color: #F2F0F0;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: lighter;
+    border-left: 2px solid #F2F0F0;
+    padding-left: 20px;
+    margin: 0;
+}
+
+.navLinks,
+.logoutBtn {
+    display: none;
+}
+
+
+.pageCenter {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.loginCard {
+    width: 100%;
+    max-width: 800px;
+    padding: 50px 30px;
+    border-radius: 30px;
+    margin: 40px auto;
+    background: #734230;
+    backdrop-filter: blur(10px);
+    border: 2px solid #40251F;
+    box-shadow: 0 15px 40px rgba(49, 49, 49, 0.35);
+    animation: fadeInUp 0.7s ease;
+}
+
+.loginCard:hover {
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45);
+    transform: translateY(-3px);
+    transition: all 0.3s ease;
+}
+
+#loginForm {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 12px 10px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    font-size: 50px;
+    color: #F2F0F0;
+    margin-bottom: 60px;
+}
+
+#loginForm input {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+#loginForm input:focus {
+    outline: none;
+    border-color: #F2F0F0;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+}
+
+label {
+    font-size: 18px;
+    color: #F2F0F0;
+    font-weight: bold;
+}
+
+#loginForm button {
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-top: 15px;
+    padding: 6px 20px;
+}
+
+#forgotPassword,
+#notMember {
+    text-align: center;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+#forgotPassword label,
+#notMember label {
+    color: #F2F0F0;
+    font-size: 16px;
+    font-weight: lighter;
+}
+
+.errorMsg {
+    grid-column: 1 / -1;
+    color: #F2F0F0;
+    font-size: 14px;
+    margin: 0;
+    text-align: center;
+}
+
+button {
+    padding: 6px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+
+    background-color: #40251F;
+    color: #F2F0F0;
+    font-weight: bold;
+
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        background-color 0.15s ease;
+}
+
+button:hover {
+    background-color: #291814;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

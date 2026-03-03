@@ -1,0 +1,139 @@
+.pageCenter {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.newFlat {
+    width: 100%;
+    max-width: 800px;
+    padding: 50px 30px;
+    border-radius: 30px;
+    margin: 40px auto;
+    background: #f2f0f059;
+    backdrop-filter: blur(10px);
+    border: 1px solid #D9AE89;
+}
+
+.newFlat:hover {
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45);
+    transform: translateY(-3px);
+    transition: all 0.3s ease;
+}
+
+#NewFlatForm {
+    display: grid;
+    grid-template-columns: 120px 1fr 120px 1fr;
+    column-gap: 40px;
+    row-gap: 15px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    font-size: 50px;
+    color: #734230;
+    margin: 0 auto 60px auto;
+    backdrop-filter: blur(10px);
+
+    width: fit-content;
+    padding: 10px 40px;
+    border-radius: 12px
+}
+
+h3 {
+    font-size: 16px;
+    color: #734230;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+#NewFlatForm input {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+#NewFlatForm input[type="checkbox"] {
+    transform: scale(1.5);
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+#NewFlatForm label[for="ac"] {
+    justify-self: end;
+}
+
+#NewFlatForm input:focus {
+    outline: none;
+    border-color: #F2F0F0;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+}
+
+label {
+    font-size: 18px;
+    color: #40251F;
+    font-weight: bold;
+}
+
+#NewFlatForm button {
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-top: 50px;
+    padding: 6px 20px;
+    width: 150px;
+    height: auto;
+    font-size: 20px;
+}
+
+button {
+    padding: 6px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+
+    background-color: #291814;
+    color: #F2F0F0;
+    font-weight: bold;
+
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        background-color 0.15s ease;
+}
+
+button:hover {
+    background-color: #291814;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 700px) {
+    #NewFlatForm {
+        grid-template-columns: 120px 1fr;
+    }
+}
