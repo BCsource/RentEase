@@ -7,3 +7,6 @@ Data persistence is handled through localStorage, simulating a simple data manag
 Additionally, attention was given to the user interface through responsive layout techniques, as well as subtle animations and micro-interactions to improve overall usability.
 
 This project demonstrates skills in DOM manipulation, JavaScript logic, code organisation, and the development of functional and user-friendly interfaces.
+
+
+https://bcsource.github.io/RentEase/login.html
